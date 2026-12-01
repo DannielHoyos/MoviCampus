@@ -1,0 +1,118 @@
+.route-card {
+    width: 100%;
+    padding: var(--space-5);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-white);
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+  }
+  
+  .route-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  
+  .route-card__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--space-4);
+  }
+  
+  .route-card__code {
+    display: inline-block;
+    margin-bottom: var(--space-1);
+    color: var(--color-primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  
+  .route-card h2 {
+    margin: 0;
+    color: var(--color-text-primary);
+    font-size: 1.25rem;
+  }
+  
+  .favorite-button {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    background: var(--color-white);
+    color: var(--color-text-secondary);
+    font-size: 1.25rem;
+  }
+  
+  .favorite-button:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+  }
+  
+  .favorite-button--active {
+    border-color: #fecaca;
+    background: #fff5f5;
+    color: var(--color-error);
+  }
+  
+  .route-card__path {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-top: var(--space-5);
+    color: var(--color-text-secondary);
+    font-size: 0.95rem;
+  }
+  
+  .route-card__path strong {
+    color: var(--color-text-primary);
+  }
+  
+  .route-card__details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+  }
+  
+  .route-card__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-4);
+    margin-top: var(--space-5);
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--color-border);
+  }
+  
+  .route-status {
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #f3f4f6;
+    color: var(--color-text-secondary);
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  
+  .route-status--available {
+    background: #ecfdf3;
+    color: var(--color-success);
+  }
+  
+  .route-card__button {
+    border: 0;
+    border-radius: var(--radius-md);
+    padding: 10px 16px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-weight: 600;
+  }
+  
+  .route-card__button:hover {
+    opacity: 0.92;
+  }

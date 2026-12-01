@@ -1,0 +1,291 @@
+.route-detail {
+    min-height: 100vh;
+    background: var(--color-surface);
+  }
+  
+  .route-detail__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 76px;
+    padding: 0 var(--space-7);
+    background: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+  }
+  
+  .route-detail__brand {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+  
+  .route-detail__logo {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: var(--radius-md);
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-weight: 800;
+  }
+  
+  .route-detail__brand strong {
+    display: block;
+  }
+  
+  .route-detail__brand span {
+    display: block;
+    margin-top: 3px;
+    color: var(--color-text-muted);
+    font-size: 0.82rem;
+  }
+  
+  .route-detail__content {
+    width: min(1100px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: var(--space-7) 0;
+  }
+  
+  .route-detail__intro {
+    padding: var(--space-6);
+    border-radius: var(--radius-lg);
+    background: var(--color-white);
+    box-shadow: var(--shadow-md);
+  }
+  
+  .route-detail__eyebrow {
+    display: block;
+    margin-bottom: var(--space-2);
+    color: var(--color-primary);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  .route-detail__title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--space-5);
+  }
+  
+  .route-detail__code {
+    display: inline-block;
+    margin-bottom: var(--space-2);
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+  
+  .route-detail__title-row h1 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+  }
+  
+  .route-detail__title-row p {
+    margin-top: var(--space-3);
+    color: var(--color-text-secondary);
+  }
+  
+  .route-detail__status {
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: #ecfdf3;
+    color: var(--color-success);
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+  
+  .route-detail__summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+    margin-top: var(--space-5);
+  }
+  
+  .route-detail__summary article {
+    padding: var(--space-5);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-white);
+  }
+  
+  .route-detail__summary span {
+    display: block;
+    color: var(--color-text-secondary);
+    font-size: 0.88rem;
+  }
+  
+  .route-detail__summary strong {
+    display: block;
+    margin-top: var(--space-2);
+    color: var(--color-text-primary);
+    font-size: 1.25rem;
+  }
+  
+  .route-detail__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+    margin-top: var(--space-5);
+  }
+  
+  .route-detail__panel {
+    padding: var(--space-5);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-white);
+  }
+  
+  .route-detail__panel-heading h2 {
+    font-size: 1.3rem;
+  }
+  
+  .route-stops {
+    margin-top: var(--space-5);
+  }
+  
+  .route-stops li {
+    position: relative;
+    display: flex;
+    gap: var(--space-3);
+    padding-bottom: var(--space-5);
+  }
+  
+  .route-stops li:last-child {
+    padding-bottom: 0;
+  }
+  
+  .route-stops li:not(:last-child)::before {
+    position: absolute;
+    left: 15px;
+    top: 32px;
+    width: 2px;
+    height: calc(100% - 20px);
+    background: var(--color-border);
+    content: '';
+  }
+  
+  .route-stop__number {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    place-items: center;
+    border-radius: 50%;
+    background: #eaf2ff;
+    color: var(--color-primary);
+    font-weight: 700;
+  }
+  
+  .route-stop__content strong {
+    display: block;
+    padding-top: 6px;
+  }
+  
+  .route-stop__content span {
+    display: block;
+    margin-top: 3px;
+    color: var(--color-text-muted);
+    font-size: 0.83rem;
+  }
+  
+  .route-schedules {
+    margin-top: var(--space-5);
+  }
+  
+  .route-schedule {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-4) 0;
+    border-top: 1px solid var(--color-border);
+  }
+  
+  .route-schedule:first-child {
+    border-top: 0;
+  }
+  
+  .route-schedule strong {
+    display: block;
+    font-size: 1.1rem;
+  }
+  
+  .route-schedule span:not(.route-schedule__badge) {
+    display: block;
+    margin-top: 4px;
+    color: var(--color-text-secondary);
+    font-size: 0.85rem;
+  }
+  
+  .route-schedule__badge {
+    padding: 5px 8px;
+    border-radius: 999px;
+    background: #ecfdf3;
+    color: var(--color-success);
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+  
+  .route-schedules__empty {
+    color: var(--color-text-secondary);
+  }
+  
+  .route-detail__action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-5);
+    margin-top: var(--space-5);
+    padding: var(--space-5);
+    border-radius: var(--radius-lg);
+    background: var(--color-navy);
+    color: var(--color-white);
+  }
+  
+  .route-detail__action strong,
+  .route-detail__action span {
+    display: block;
+  }
+  
+  .route-detail__action span {
+    margin-top: 5px;
+    color: #cbd5e1;
+    font-size: 0.88rem;
+  }
+  
+  @media (max-width: 800px) {
+    .route-detail__grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .route-detail__summary {
+      grid-template-columns: 1fr;
+    }
+  
+    .route-detail__header {
+      padding: 0 var(--space-4);
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .route-detail__title-row,
+    .route-detail__action {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  
+    .route-detail__content {
+      width: min(100% - 16px, 700px);
+      padding: var(--space-5) 0;
+    }
+  
+    .route-detail__intro,
+    .route-detail__panel {
+      padding: var(--space-4);
+    }
+  }

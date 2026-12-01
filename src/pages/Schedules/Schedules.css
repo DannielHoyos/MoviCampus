@@ -1,0 +1,225 @@
+.schedules {
+    min-height: 100vh;
+    background: var(--color-surface);
+  }
+  
+  .schedules__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 76px;
+    padding: 0 var(--space-7);
+    background: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+  }
+  
+  .schedules__brand {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+  
+  .schedules__logo {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: var(--radius-md);
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-weight: 800;
+  }
+  
+  .schedules__brand strong {
+    display: block;
+  }
+  
+  .schedules__brand span {
+    display: block;
+    margin-top: 3px;
+    color: var(--color-text-muted);
+    font-size: 0.82rem;
+  }
+  
+  .schedules__content {
+    width: min(1050px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: var(--space-7) 0;
+  }
+  
+  .schedules__intro {
+    margin-bottom: var(--space-6);
+  }
+  
+  .schedules__eyebrow {
+    display: block;
+    margin-bottom: var(--space-2);
+    color: var(--color-primary);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  .schedules__intro h1 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+  }
+  
+  .schedules__intro p {
+    max-width: 700px;
+    margin-top: var(--space-3);
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+  }
+  
+  .schedules__filter {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    padding: var(--space-5);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-white);
+  }
+  
+  .schedules__filter label {
+    color: var(--color-text-secondary);
+    font-weight: 600;
+  }
+  
+  .schedules__filter select {
+    min-height: 44px;
+    min-width: 280px;
+    padding: 0 var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-white);
+    color: var(--color-text-primary);
+  }
+  
+  .schedules__filter select:focus {
+    border-color: var(--color-primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(23, 92, 211, 0.12);
+  }
+  
+  .schedules__list {
+    display: grid;
+    gap: var(--space-4);
+    margin-top: var(--space-6);
+  }
+  
+  .schedule-card {
+    display: grid;
+    grid-template-columns: 170px 1fr auto;
+    align-items: center;
+    gap: var(--space-5);
+    padding: var(--space-5);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-white);
+    box-shadow: var(--shadow-sm);
+  }
+  
+  .schedule-card__time {
+    padding-right: var(--space-5);
+    border-right: 1px solid var(--color-border);
+  }
+  
+  .schedule-card__time span {
+    display: block;
+    color: var(--color-text-muted);
+    font-size: 0.8rem;
+  }
+  
+  .schedule-card__time strong {
+    display: block;
+    margin-top: var(--space-2);
+    color: var(--color-primary);
+    font-size: 1.5rem;
+  }
+  
+  .schedule-card__code {
+    color: var(--color-primary);
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+  
+  .schedule-card__route h2 {
+    margin-top: 4px;
+    font-size: 1.15rem;
+  }
+  
+  .schedule-card__route p {
+    margin-top: 5px;
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+  }
+  
+  .schedule-card__meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--space-2);
+    color: var(--color-text-muted);
+    font-size: 0.8rem;
+  }
+  
+  .schedule-card__badge {
+    padding: 5px 9px;
+    border-radius: 999px;
+    background: #ecfdf3;
+    color: var(--color-success);
+    font-weight: 700;
+  }
+  
+  .schedules__empty {
+    padding: var(--space-7);
+    border: 1px dashed var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-white);
+    text-align: center;
+  }
+  
+  .schedules__empty p {
+    margin-top: var(--space-2);
+    color: var(--color-text-secondary);
+  }
+  
+  @media (max-width: 800px) {
+    .schedules__header {
+      padding: 0 var(--space-4);
+    }
+  
+    .schedule-card {
+      grid-template-columns: 1fr;
+    }
+  
+    .schedule-card__time {
+      padding-right: 0;
+      padding-bottom: var(--space-4);
+      border-right: 0;
+      border-bottom: 1px solid var(--color-border);
+    }
+  
+    .schedule-card__meta {
+      align-items: flex-start;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .schedules__content {
+      width: min(100% - 16px, 700px);
+      padding: var(--space-5) 0;
+    }
+  
+    .schedules__filter {
+      align-items: stretch;
+      flex-direction: column;
+    }
+  
+    .schedules__filter select {
+      width: 100%;
+      min-width: 0;
+    }
+  }

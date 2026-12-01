@@ -1,0 +1,315 @@
+.admin-dashboard {
+    min-height: 100vh;
+    background: var(--color-surface);
+  }
+  
+  .admin-dashboard__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 76px;
+    padding: 0 var(--space-7);
+    background: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+  }
+  
+  .admin-dashboard__brand {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+  
+  .admin-dashboard__logo {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: var(--radius-md);
+    background: var(--color-navy);
+    color: var(--color-white);
+    font-weight: 800;
+  }
+  
+  .admin-dashboard__brand strong {
+    display: block;
+  }
+  
+  .admin-dashboard__brand span {
+    display: block;
+    margin-top: 3px;
+    color: var(--color-text-muted);
+    font-size: 0.82rem;
+  }
+  
+  .admin-dashboard__header-actions {
+    display: flex;
+    gap: var(--space-2);
+  }
+  
+  .admin-dashboard__content {
+    width: min(1200px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: var(--space-7) 0;
+  }
+  
+  .admin-dashboard__welcome {
+    margin-bottom: var(--space-6);
+  }
+  
+  .admin-dashboard__eyebrow {
+    display: block;
+    margin-bottom: var(--space-2);
+    color: var(--color-primary);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  .admin-dashboard__welcome h1 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+  }
+  
+  .admin-dashboard__welcome p {
+    max-width: 700px;
+    margin-top: var(--space-3);
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+  }
+  
+  .admin-dashboard__stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+    margin-bottom: var(--space-6);
+  }
+  
+  .admin-dashboard__stats article {
+    padding: var(--space-5);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-white);
+  }
+  
+  .admin-dashboard__stats span {
+    display: block;
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+  }
+  
+  .admin-dashboard__stats strong {
+    display: block;
+    margin-top: var(--space-2);
+    font-size: 2rem;
+  }
+  
+  .admin-dashboard__grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: var(--space-4);
+    margin-bottom: var(--space-5);
+  }
+  
+  .admin-panel {
+    margin-bottom: var(--space-5);
+    padding: var(--space-5);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-white);
+  }
+  
+  .admin-panel__heading {
+    margin-bottom: var(--space-5);
+  }
+  
+  .admin-panel__heading h2 {
+    font-size: 1.3rem;
+  }
+  
+  .admin-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  
+  .admin-form label {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+  
+  .admin-form label span {
+    color: var(--color-text-secondary);
+    font-size: 0.88rem;
+    font-weight: 600;
+  }
+  
+  .admin-form input,
+  .admin-form select,
+  .admin-form textarea {
+    width: 100%;
+    padding: 0 var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-white);
+    color: var(--color-text-primary);
+  }
+  
+  .admin-form input,
+  .admin-form select {
+    min-height: 44px;
+  }
+  
+  .admin-form textarea {
+    padding-top: var(--space-3);
+    padding-bottom: var(--space-3);
+    resize: vertical;
+  }
+  
+  .admin-form input:focus,
+  .admin-form select:focus,
+  .admin-form textarea:focus {
+    border-color: var(--color-primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(23, 92, 211, 0.12);
+  }
+  
+  .admin-form__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+  }
+  
+  .admin-form__actions {
+    display: flex;
+    gap: var(--space-2);
+  }
+  
+  .admin-form__error {
+    color: var(--color-error);
+    font-size: 0.88rem;
+  }
+  
+  .admin-checkbox {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    gap: var(--space-2) !important;
+    cursor: pointer;
+  }
+  
+  .admin-checkbox input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--color-primary);
+  }
+  
+  .admin-table {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .admin-route {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: var(--space-5);
+    align-items: center;
+    padding: var(--space-4) 0;
+    border-top: 1px solid var(--color-border);
+  }
+  
+  .admin-route:first-child {
+    border-top: 0;
+  }
+  
+  .admin-route__code {
+    color: var(--color-primary);
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+  
+  .admin-route__main h3 {
+    margin-top: 3px;
+    font-size: 1rem;
+  }
+  
+  .admin-route__main p {
+    margin-top: 4px;
+    color: var(--color-text-secondary);
+    font-size: 0.87rem;
+  }
+  
+  .admin-route__meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    color: var(--color-text-muted);
+    font-size: 0.82rem;
+  }
+  
+  .admin-status {
+    padding: 5px 9px;
+    border-radius: 999px;
+    background: #f3f4f6;
+    color: var(--color-text-secondary);
+    font-weight: 700;
+  }
+  
+  .admin-status--active {
+    background: #ecfdf3;
+    color: var(--color-success);
+  }
+  
+  .admin-route__actions {
+    display: flex;
+    gap: var(--space-2);
+  }
+  
+  @media (max-width: 950px) {
+    .admin-dashboard__grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .admin-route {
+      grid-template-columns: 1fr;
+    }
+  
+    .admin-route__meta {
+      justify-content: flex-start;
+      flex-wrap: wrap;
+    }
+  }
+  
+  @media (max-width: 700px) {
+    .admin-dashboard__header {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: var(--space-4);
+      padding: var(--space-4);
+    }
+  
+    .admin-dashboard__header-actions {
+      width: 100%;
+    }
+  
+    .admin-dashboard__header-actions .mc-button {
+      flex: 1;
+    }
+  
+    .admin-dashboard__content {
+      width: min(100% - 16px, 700px);
+      padding: var(--space-5) 0;
+    }
+  
+    .admin-dashboard__stats {
+      grid-template-columns: 1fr;
+    }
+  
+    .admin-form__row {
+      grid-template-columns: 1fr;
+    }
+  
+    .admin-route__actions {
+      flex-wrap: wrap;
+    }
+  }
